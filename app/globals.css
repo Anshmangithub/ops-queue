@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.45 system-ui, sans-serif; background: #f4f5f7; color: #1b1f24; }
+main { max-width: 960px; margin: 0 auto; padding: 16px; display: grid; gap: 16px; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+h1 { margin: 0; font-size: 1.5rem; } h2 { margin: 0 0 8px; font-size: 1.05rem; }
+.card { background: #fff; border: 1px solid #dde1e6; border-radius: 8px; padding: 12px; }
+button { font: inherit; padding: 8px 14px; border-radius: 6px; border: 1px solid #b8bfc7; background: #fff; cursor: pointer; }
+button.primary { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
+button:disabled { opacity: .6; cursor: default; }
+.notice { padding: 8px 12px; border-radius: 6px; margin: 0; }
+.notice.ok { background: #e3f6e8; color: #14532d; } .notice.err { background: #fde8e8; color: #7f1d1d; }
+.agents { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.agent { display: grid; gap: 2px; }
+.form { display: grid; gap: 10px; }
+.form label, .filters label { display: grid; gap: 4px; font-weight: 600; font-size: .9rem; }
+.form input, .form select, .filters select { font: inherit; padding: 7px; border: 1px solid #b8bfc7; border-radius: 6px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+small.bad, .bad { color: #b91c1c; } .ok { color: #166534; } .muted { color: #667085; }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 10px; }
+.count { margin-left: auto; color: #667085; }
+.queue { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.req .row1 { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.req .id { font-weight: 700; }
+.req .title { margin: 4px 0; }
+.req .state { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; font-size: .9rem; }
+.pill { background: #eef0f3; border-radius: 99px; padding: 1px 9px; font-size: .8rem; }
+.pill.p1 { background: #fee2e2; color: #991b1b; } .pill.p2 { background: #fef3c7; color: #92400e; }
+.pill.p3 { background: #dbeafe; color: #1e40af; }
+@media (min-width: 700px) { .req { display: grid; grid-template-columns: 1fr; } }
